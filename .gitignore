@@ -1,2 +1,4 @@
 # Ignore Maven target directory
 target/
+hello-native.yaml
+kind-config.yaml
